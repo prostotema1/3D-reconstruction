@@ -1,0 +1,19 @@
+{
+  "193": {
+    "class_type": "LoadBackgroundRemovalModel",
+    "inputs": {
+      "bg_removal_name": "birefnet.safetensors"
+    }
+  },
+  "400": {
+    "class_type": "DiplomaUniForgeV11",
+    "inputs": {
+      "bg_removal_model": [
+        "193",
+        0
+      ],
+      "photo_folder": "mac",
+      "version": "v11c"
+    }
+  }
+}

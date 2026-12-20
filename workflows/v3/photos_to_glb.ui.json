@@ -1,0 +1,50 @@
+{
+  "last_node_id": 3,
+  "last_link_id": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LoadBackgroundRemovalModel",
+      "pos": [0, 100],
+      "size": [340, 80],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "outputs": [{"name": "bg_model", "type": "BACKGROUND_REMOVAL", "links": [1]}],
+      "properties": {"Node name for S&R": "LoadBackgroundRemovalModel"},
+      "widgets_values": ["birefnet.safetensors"]
+    },
+    {
+      "id": 2,
+      "type": "DiplomaPhotosToGLB",
+      "pos": [450, 100],
+      "size": [430, 280],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [{"name": "bg_removal_model", "type": "BACKGROUND_REMOVAL", "link": 1}],
+      "outputs": [
+        {"name": "glb_path", "type": "STRING", "links": []},
+        {"name": "report_path", "type": "STRING", "links": []}
+      ],
+      "properties": {"Node name for S&R": "DiplomaPhotosToGLB"},
+      "widgets_values": ["toy", "D:\\Diploma\\tools\\colmap-4.2.1\\COLMAP.bat", 1600, 0.5, "MEDIUM"]
+    },
+    {
+      "id": 3,
+      "type": "MarkdownNote",
+      "pos": [0, -250],
+      "size": [780, 260],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {"Node name for S&R": "MarkdownNote"},
+      "widgets_values": ["# N photos to GLB\n1. Put all photographs of one object in ComfyUI/input/toy (or change photo_folder).\n2. Install COLMAP and the Diploma custom node.\n3. Set colmap_executable to the full path of COLMAP.bat if it is not in PATH.\n4. Queue. Results and report appear under ComfyUI/output/diploma_multiview.\nThe pipeline uses BiRefNet masks, COLMAP camera registration and dense reconstruction, then exports a textured GLB.\nIf registration fails, add overlapping photos between distant viewpoints."]
+    }
+  ],
+  "links": [[1, 1, 0, 2, 0, "BACKGROUND_REMOVAL"]],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}

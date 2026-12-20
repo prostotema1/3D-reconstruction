@@ -1,0 +1,17 @@
+{
+  "selected": "toy_0002.png",
+  "all_prepared": [
+    "toy_0000.png",
+    "toy_0001.png",
+    "toy_0002.png",
+    "toy_0003.png",
+    "toy_0004.png",
+    "toy_0005.png",
+    "toy_0006.png",
+    "toy_0007.png",
+    "toy_0008.png",
+    "toy_0009.png",
+    "toy_0010.png"
+  ],
+  "warning": "All N photos are prepared; single-view model branches use one selected image. Pixal3D requires manually verified four cardinal views. Qwen output must be reviewed before 3D use."
+}

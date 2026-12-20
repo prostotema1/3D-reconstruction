@@ -1,0 +1,104 @@
+{
+  "id": "0eb8c869-6031-4803-bce2-7d46fe2ec522",
+  "revision": 0,
+  "last_node_id": 400,
+  "last_link_id": 3,
+  "nodes": [
+    {
+      "id": 193,
+      "type": "LoadBackgroundRemovalModel",
+      "pos": [
+        70,
+        230
+      ],
+      "size": [
+        330,
+        90
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "bg_model",
+          "type": "BACKGROUND_REMOVAL",
+          "links": [
+            3
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadBackgroundRemovalModel",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "models": [
+          {
+            "name": "birefnet.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/BiRefNet/resolve/main/background_removal/birefnet.safetensors",
+            "directory": "background_removal"
+          }
+        ]
+      },
+      "widgets_values": [
+        "birefnet.safetensors"
+      ],
+      "widgets_values_named": {
+        "bg_removal_name": "birefnet.safetensors"
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 400,
+      "type": "DiplomaUniForgeV11",
+      "pos": [
+        510,
+        230
+      ],
+      "size": [
+        370,
+        180
+      ],
+      "flags": {},
+      "mode": 0,
+      "order": 1,
+      "inputs": [
+        {
+          "name": "bg_removal_model",
+          "type": "BACKGROUND_REMOVAL",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "DiplomaUniForgeV11"
+      },
+      "widgets_values": [
+        "mac",
+        "v11c"
+      ],
+      "title": "UniForge3D V11C | Photo + PBR"
+    }
+  ],
+  "links": [
+    [
+      3,
+      193,
+      0,
+      400,
+      0,
+      "BACKGROUND_REMOVAL"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}

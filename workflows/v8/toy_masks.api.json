@@ -1,0 +1,580 @@
+{
+  "1": {
+    "class_type": "LoadBackgroundRemovalModel",
+    "inputs": {
+      "bg_removal_name": "birefnet.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "toy/12212.jpg"
+    }
+  },
+  "3": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "2",
+        0
+      ],
+      "width": 1152,
+      "height": 1536,
+      "crop": "disabled",
+      "upscale_method": "lanczos"
+    }
+  },
+  "4": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "image": [
+        "3",
+        0
+      ],
+      "bg_removal_model": [
+        "1",
+        0
+      ],
+      "resolution": 1024
+    }
+  },
+  "5": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "5",
+        0
+      ],
+      "filename_prefix": "diploma_v8/masks/12212"
+    }
+  },
+  "7": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "toy/12213.jpg"
+    }
+  },
+  "8": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "7",
+        0
+      ],
+      "width": 1152,
+      "height": 1536,
+      "crop": "disabled",
+      "upscale_method": "lanczos"
+    }
+  },
+  "9": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "image": [
+        "8",
+        0
+      ],
+      "bg_removal_model": [
+        "1",
+        0
+      ],
+      "resolution": 1024
+    }
+  },
+  "10": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "9",
+        0
+      ]
+    }
+  },
+  "11": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "10",
+        0
+      ],
+      "filename_prefix": "diploma_v8/masks/12213"
+    }
+  },
+  "12": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "toy/12214.jpg"
+    }
+  },
+  "13": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "12",
+        0
+      ],
+      "width": 1152,
+      "height": 1536,
+      "crop": "disabled",
+      "upscale_method": "lanczos"
+    }
+  },
+  "14": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "image": [
+        "13",
+        0
+      ],
+      "bg_removal_model": [
+        "1",
+        0
+      ],
+      "resolution": 1024
+    }
+  },
+  "15": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "14",
+        0
+      ]
+    }
+  },
+  "16": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "15",
+        0
+      ],
+      "filename_prefix": "diploma_v8/masks/12214"
+    }
+  },
+  "17": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "toy/12215.jpg"
+    }
+  },
+  "18": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "17",
+        0
+      ],
+      "width": 1152,
+      "height": 1536,
+      "crop": "disabled",
+      "upscale_method": "lanczos"
+    }
+  },
+  "19": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "image": [
+        "18",
+        0
+      ],
+      "bg_removal_model": [
+        "1",
+        0
+      ],
+      "resolution": 1024
+    }
+  },
+  "20": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "19",
+        0
+      ]
+    }
+  },
+  "21": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "20",
+        0
+      ],
+      "filename_prefix": "diploma_v8/masks/12215"
+    }
+  },
+  "22": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "toy/12216.jpg"
+    }
+  },
+  "23": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "22",
+        0
+      ],
+      "width": 1152,
+      "height": 1536,
+      "crop": "disabled",
+      "upscale_method": "lanczos"
+    }
+  },
+  "24": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "image": [
+        "23",
+        0
+      ],
+      "bg_removal_model": [
+        "1",
+        0
+      ],
+      "resolution": 1024
+    }
+  },
+  "25": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "24",
+        0
+      ]
+    }
+  },
+  "26": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "25",
+        0
+      ],
+      "filename_prefix": "diploma_v8/masks/12216"
+    }
+  },
+  "27": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "toy/12217.jpg"
+    }
+  },
+  "28": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "27",
+        0
+      ],
+      "width": 1152,
+      "height": 1536,
+      "crop": "disabled",
+      "upscale_method": "lanczos"
+    }
+  },
+  "29": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "image": [
+        "28",
+        0
+      ],
+      "bg_removal_model": [
+        "1",
+        0
+      ],
+      "resolution": 1024
+    }
+  },
+  "30": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "29",
+        0
+      ]
+    }
+  },
+  "31": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "30",
+        0
+      ],
+      "filename_prefix": "diploma_v8/masks/12217"
+    }
+  },
+  "32": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "toy/12218.jpg"
+    }
+  },
+  "33": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "32",
+        0
+      ],
+      "width": 1152,
+      "height": 1536,
+      "crop": "disabled",
+      "upscale_method": "lanczos"
+    }
+  },
+  "34": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "image": [
+        "33",
+        0
+      ],
+      "bg_removal_model": [
+        "1",
+        0
+      ],
+      "resolution": 1024
+    }
+  },
+  "35": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "34",
+        0
+      ]
+    }
+  },
+  "36": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "35",
+        0
+      ],
+      "filename_prefix": "diploma_v8/masks/12218"
+    }
+  },
+  "37": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "toy/12219.jpg"
+    }
+  },
+  "38": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "37",
+        0
+      ],
+      "width": 1152,
+      "height": 1536,
+      "crop": "disabled",
+      "upscale_method": "lanczos"
+    }
+  },
+  "39": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "image": [
+        "38",
+        0
+      ],
+      "bg_removal_model": [
+        "1",
+        0
+      ],
+      "resolution": 1024
+    }
+  },
+  "40": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "39",
+        0
+      ]
+    }
+  },
+  "41": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "40",
+        0
+      ],
+      "filename_prefix": "diploma_v8/masks/12219"
+    }
+  },
+  "42": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "toy/12220.jpg"
+    }
+  },
+  "43": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "42",
+        0
+      ],
+      "width": 1152,
+      "height": 1536,
+      "crop": "disabled",
+      "upscale_method": "lanczos"
+    }
+  },
+  "44": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "image": [
+        "43",
+        0
+      ],
+      "bg_removal_model": [
+        "1",
+        0
+      ],
+      "resolution": 1024
+    }
+  },
+  "45": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "44",
+        0
+      ]
+    }
+  },
+  "46": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "45",
+        0
+      ],
+      "filename_prefix": "diploma_v8/masks/12220"
+    }
+  },
+  "47": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "toy/12221.jpg"
+    }
+  },
+  "48": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "47",
+        0
+      ],
+      "width": 1152,
+      "height": 1536,
+      "crop": "disabled",
+      "upscale_method": "lanczos"
+    }
+  },
+  "49": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "image": [
+        "48",
+        0
+      ],
+      "bg_removal_model": [
+        "1",
+        0
+      ],
+      "resolution": 1024
+    }
+  },
+  "50": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "49",
+        0
+      ]
+    }
+  },
+  "51": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "50",
+        0
+      ],
+      "filename_prefix": "diploma_v8/masks/12221"
+    }
+  },
+  "52": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "toy/12222.jpg"
+    }
+  },
+  "53": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "52",
+        0
+      ],
+      "width": 1152,
+      "height": 1536,
+      "crop": "disabled",
+      "upscale_method": "lanczos"
+    }
+  },
+  "54": {
+    "class_type": "RemoveBackground",
+    "inputs": {
+      "image": [
+        "53",
+        0
+      ],
+      "bg_removal_model": [
+        "1",
+        0
+      ],
+      "resolution": 1024
+    }
+  },
+  "55": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "54",
+        0
+      ]
+    }
+  },
+  "56": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "55",
+        0
+      ],
+      "filename_prefix": "diploma_v8/masks/12222"
+    }
+  }
+}

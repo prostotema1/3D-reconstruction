@@ -1,0 +1,2 @@
+trimesh>=4.0,<5
+plyfile>=1.1,<2
